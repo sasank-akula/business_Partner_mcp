@@ -1,0 +1,3 @@
+service mcpService @(path:'/mcps') {
+    
+}
